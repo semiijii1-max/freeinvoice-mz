@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MZ Invoice Maker Tools - Free Professional Invoice Maker Online</title>
+<meta name="description" content="MZ Invoice Maker Tools - Create professional invoice for any work in the world in 2 minutes. 100% Free, No Sign Up. Download PDF and PNG Invoice.">
+<meta name="keywords" content="MZ Invoice Maker Tools, free invoice maker, invoice maker for all works">
+<meta name="author" content="MZ Invoice Maker Tools">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<meta property="og:image" content="https://semiii1-max.github.io/Free-invoice-maker-/logo.png">
+<meta name="twitter:image" content="https://semiii1-max.github.io/Free-invoice-maker-/logo.png">
+<meta property="og:title" content="MZ Invoice Maker Tools - Professional Invoices Free">
+<meta property="og:description" content="Create invoice for any work in the world. Free, Fast, PDF and PNG Download.">
+<meta property="og:site_name" content="MZ Invoice Maker Tools">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+*{box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#eef2f7;margin:0}
+.topbar{background:linear-gradient(90deg,#0b2a4a,#154a7a);color:#fff;padding:24px 15px;text-align:center;border-bottom:5px solid #d4af37}
+.topbar h1{margin:0;font-size:32px;letter-spacing:2px}.topbar h1 span{color:#d4af37}
+.topbar p{margin:7px 0 0;font-size:13px;opacity:.85;letter-spacing:1px}
+.steps{max-width:950px;margin:16px auto;display:flex;gap:12px;padding:0 12px}
+.step{flex:1;background:#fff;padding:12px;border-radius:12px;text-align:center;font-size:13px;font-weight:700;color:#0b2a4a;box-shadow:0 3px 12px #0001;border-top:3px solid #d4af37}
+.step span{display:block;background:#0b2a4a;color:#fff;width:26px;height:26px;border-radius:50%;margin:0 auto 6px;line-height:26px}
+.container{max-width:950px;background:#fff;margin:10px auto 25px;padding:28px;border-radius:16px;box-shadow:0 15px 40px #0002}
+.invoice-head{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}
+.brand-badge{background:#0b2a4a;color:#fff;padding:7px 13px;border-radius:20px;font-size:12px;font-weight:800;letter-spacing:1px;border:1px solid #d4af37}
+.brand-badge b{color:#d4af37}
+.logo-box{width:130px;height:130px;border:1.5px dashed #94a3b8;border-radius:14px;display:flex;align-items:center;justify-content:center;overflow:hidden;text-align:center;font-size:12px;color:#64748b;background:#f8fafc;cursor:pointer}
+.logo-box img{width:100%;height:100%;object-fit:cover}
+.dp-note{font-size:11px;color:#64748b;text-align:center;margin-top:5px}
+label{font-size:11px;font-weight:800;color:#334155;text-transform:uppercase;letter-spacing:.5px}
+input,select,textarea{width:100%;padding:11px;margin:6px 0 12px;border:1px solid #cbd5e1;border-radius:9px;font-size:14px;background:#f8fafc;color:#000}
+input:focus,textarea:focus{outline:none;border-color:#0b2a4a;background:#fff}
+.flex{display:flex;gap:16px}.flex>div{flex:1}
+h2{color:#0b2a4a;margin:8px 0 0;font-size:38px;letter-spacing:3px}
+.small-mz{font-size:13px;font-weight:800;color:#b8911f;letter-spacing:2px}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th{background:#0b2a4a;color:#fff;padding:13px;font-size:13px;text-align:left}
+td{padding:6px;border-bottom:1px solid #e2e8f0}
+.btn{background:#0b2a4a;color:#fff;border:none;padding:14px;border-radius:10px;font-weight:800;cursor:pointer;width:100%;margin-top:12px;font-size:15px}
+.btn-green{background:#15803d}.btn-gold{background:#b8911f}.btn-light{background:#eef2f7;color:#0b2a4a}.btn-purple{background:#6d28d9}
+.summary{max-width:340px;margin-left:auto;margin-top:16px;font-size:14px}
+.summary div{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #eee}
+.summary .grand{background:#0b2a4a;color:#fff;padding:12px;border-radius:10px;margin-top:8px}
+.footer{text-align:center;font-size:12px;color:#94a3b8;margin-top:22px;border-top:1px solid #eee;padding-top:12px}
+.footer b{color:#0b2a4a}
+.sig{margin-top:35px;display:flex;justify-content:space-between}
+.sig div{border-top:1px solid #333;width:210px;text-align:center;padding-top:6px;font-size:12px}
+@media print{.no-print{display:none} body{background:#fff} .container{box-shadow:none}}
+@media(max-width:600px){.flex{flex-direction:column}.steps{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="topbar no-print"><h1>MZ <span>INVOICE MAKER TOOLS</span></h1><p>PROFESSIONAL INVOICE FOR EVERY WORK IN THE WORLD - FREE - FAST - NO SIGN UP</p></div>
+<div class="steps no-print"><div class="step"><span>1</span>Enter Your Details</div><div class="step"><span>2</span>Add Items</div><div class="step"><span>3</span>Download PDF / PNG</div></div>
+
+<div class="container" id="invoiceArea">
+<div class="invoice-head">
+<div><label class="logo-box" for="logoInput"><span id="logoText">Click Here<br>Upload Your Logo</span><img id="logoImg" src="logo.png" style="display:none"></label><input type="file" id="logoInput" accept="image/*" hidden><div class="dp-note no-print">Change Logo Directly From Website - No Code Needed</div></div>
+<div style="text-align:right"><div class="brand-badge">MZ <b>INVOICE MAKER TOOLS</b></div><h2>INVOICE</h2><div class="small-mz">BY MZ INVOICE MAKER TOOLS</div><input id="invNo" value="MZ-001" style="max-width:180px;margin-top:10px"><br><label style="text-align:left;display:block">Date</label><input type="date" id="invDate" style="max-width:180px"></div>
+</div>
+
+<div class="flex" style="margin-top:22px"><div><label>Bill From - Your Details</label><textarea id="from" rows="4">Your Name / Business Name
+Muzaffargarh, Pakistan
+Phone: 0300-1234567</textarea></div><div><label>Bill To - Customer Details</label><textarea rows="4">Customer Name
+Address
+Phone</textarea></div></div>
+
+<div class="flex"><div><label>Work Type - Any Work</label><select id="workType"><option>Shop / Store</option><option>Freelancing / Online Work</option><option>Construction Work</option><option>Electrician / Plumber</option><option>Food / Restaurant</option><option>Mobile / Computer Shop</option><option>Doctor / Clinic</option><option>Teacher / Coaching</option><option>Transport / Driver</option><option>Other - Any Work</option></select></div><div><label>Select Currency</label><select id="currency"><option value="Rs">Rs - Pakistan / India</option><option value="$">$ - Dollar USA</option><option value="€">Euro - Europe</option><option value="£">Pound - UK</option><option value="AED">AED - Dubai</option><option value="SAR">SAR - Saudi Arabia</option></select></div></div>
+<div><label>Payment Method</label><select><option>Cash</option><option>Bank Transfer</option><option>JazzCash / Easypaisa</option><option>Credit Card</option></select></div>
+
+<table><thead><tr><th>Item / Service Name</th><th>Qty</th><th>Price</th><th>Total</th></tr></thead><tbody id="items"><tr><td><input value="Product / Service"></td><td><input type="number" value="1" class="qty"></td><td><input type="number" value="1000" class="price"></td><td class="rowTotal">1000</td></tr></tbody></table>
+<button class="btn btn-light no-print" onclick="addRow()">+ Add New Item</button>
+
+<div class="summary"><div><span>Sub Total</span><span><span class="curSym">Rs</span> <span id="sub">1000</span></span></div><div><span>Discount %</span><span><input id="disc" type="number" value="0" style="width:80px;margin:0;padding:5px"></span></div><div><span>Tax %</span><span><input id="tax" type="number" value="0" style="width:80px;margin:0;padding:5px"></span></div><div class="grand"><span>Grand Total</span><b><span class="curSym">Rs</span> <span id="grand">1000</span></b></div></div>
+<label>Notes</label><textarea rows="2">Thank You For Your Business. Payment within 7 days. - MZ Invoice Maker Tools</textarea>
+<div class="sig"><div>Customer Signature</div><div>Your Signature</div></div>
+</div>
+
+<div style="max-width:950px;margin:auto;padding:0 12px 25px">
+<button class="btn btn-green no-print" onclick="downloadPDF()">Download PDF</button>
+<button class="btn btn-purple no-print" onclick="downloadPNG()">Download PNG / Photo</button>
+<button class="btn no-print" onclick="window.print()">Print</button>
+<button class="btn btn-gold no-print" onclick="saveData()">Save</button>
+<button class="btn btn-light no-print" onclick="resetLogo()">Reset Logo To Default logo.png</button>
+<p class="footer"><b>MZ INVOICE MAKER TOOLS</b> | Invoice For Every Work In The World | Professional - Fast - Free</p>
+</div>
+
+<script>
+document.getElementById('invDate').valueAsDate=new Date();
+function calc(){let sub=0;document.querySelectorAll('#items tr').forEach(r=>{let q=r.querySelector('.qty').value||0;let p=r.querySelector('.price').value||0;let t=q*p;r.querySelector('.rowTotal').innerText=t;sub+=t});
+let disc=sub*(document.getElementById('disc').value||0)/100;let tax=(sub-disc)*(document.getElementById('tax').value||0)/100;let g=sub-disc+tax;
+document.getElementById('sub').innerText=sub;document.getElementById('grand').innerText=g.toFixed(0);
+let c=document.getElementById('currency').value;document.querySelectorAll('.curSym').forEach(e=>e.innerText=c);}
+document.addEventListener('input',calc);
+function addRow(){let tr=document.createElement('tr');tr.innerHTML='<td><input value="New Item"></td><td><input type="number" value="1" class="qty"></td><td><input type="number" value="0" class="price"></td><td class="rowTotal">0</td>';document.getElementById('items').appendChild(tr);}
+function showLogo(src){document.getElementById('logoImg').src=src;document.getElementById('logoImg').style.display='block';document.getElementById('logoText').style.display='none';}
+document.getElementById('logoInput').addEventListener('change',e=>{let f=e.target.files[0];if(!f)return;let rd=new FileReader();rd.onload=()=>{showLogo(rd.result);localStorage.setItem('myLogo',rd.result);};rd.readAsDataURL(f)});
+document.getElementById('logoImg').addEventListener('error',()=>{document.getElementById('logoImg').style.display='none';document.getElementById('logoText').style.display='block';});
+let saved=localStorage.getItem('myLogo');if(saved){showLogo(saved);}else{showLogo('logo.png');}
+function resetLogo(){localStorage.removeItem('myLogo');showLogo('logo.png');alert('Logo Reset Ho Gaya - Ab logo.png Wali DP Show Hogi');}
+function saveData(){localStorage.setItem('fromData',document.getElementById('from').value);alert('Saved Successfully!');}
+let fd=localStorage.getItem('fromData');if(fd)document.getElementById('from').value=fd;
+function downloadPDF(){let el=document.getElementById('invoiceArea');let opt={margin:0.5,filename:'MZ-Invoice-'+document.getElementById('invNo').value+'.pdf',image:{type:'jpeg',quality:0.98},html2canvas:{scale:2},jsPDF:{unit:'in',format:'a4',orientation:'portrait'}};html2pdf().set(opt).from(el).save();}
+function downloadPNG(){html2canvas(document.getElementById('invoiceArea'),{scale:2}).then(canvas=>{let a=document.createElement('a');a.download='MZ-Invoice-'+document.getElementById('invNo').value+'.png';a.href=canvas.toDataURL('image/png');a.click();});}
+calc();
+</script>
+</body>
+  </html>
